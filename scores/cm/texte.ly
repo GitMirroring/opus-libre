@@ -155,20 +155,20 @@ SongFloTexte =
   Mes por -- tes clo -- ses
   Les hom -- mes rê -- vent de pos -- sé -- der
   Mes clés se -- crè -- tes
-  Les hom -- mes rê -- vent de consom -- mer
-  Mon lot de po -- mmes
+  Les hom -- mes rê -- vent de con -- som -- mer
+  Mon lot de pom -- mes
 
   Les hom -- mes se com -- por -- tent en hom -- mes, for -- cé -- ment
 
   Les hom -- mes rê -- vent de me trom -- per
-  Chez les co -- cottes
+  Chez les co -- cot -- tes
   Les hom -- mes rê -- vent de me je -- ter
-  Je les en -- combre
+  Je les en -- com -- bre
   Les hom -- mes rê -- vent de m’en -- ter -- rer
-  Comme les ombres
+  Com -- me les om -- bres
 
   Les hom -- mes se com -- por -- te -- ront en hom -- mes,
-  En -- core et en -- core, for -- cé -- ment
+  En -- core et en -- co -- re, for -- cé -- ment
 }
 
 
@@ -557,40 +557,39 @@ LiedIIIBriceTexte =
 
 %% Blues (Prune) --------------------------------------------------%
 
+% ~ 2’30
+
 BluesPruneTexte =
 \lyricmode {
   En -- ten -- dez le blues des gueux
   Les hur -- le -- ments, les mur -- mures
   Des hum -- bles et des té -- né -- breux
-
   Ce beu -- gle -- ment tu -- mul -- tu -- eux
   N’est qu’un re -- lent de bles -- sure
   En -- ten -- dez le blues des gueux
 
-  Des dé -- chus et des lé -- preux
+  C’est le ven -- geur des lé -- preux
   Des ex -- clus et des cre -- vures
-  Des humbles et des té -- né -- breux
-
-  Entre les pleurs vé -- né -- neux
-  Et les huées des en -- flures
+  Des hum -- bles et des té -- né -- breux
+  En -- tre les pleurs vé -- né -- neux
+  Et les hu -- ées des en -- flures
   En -- ten -- dez le blues des gueux
 
   C’est le pus des ul -- cé -- reux
   Les ver -- rues et les ger -- çures
-  Des humbles et des té -- né -- breux
-
+  Des veufs et des té -- né -- breux
   Le dé -- fer -- le -- ment de ceux
   Que les rè -- gle -- ments cen -- surent
   En -- ten -- dez le blues des gueux
 
   \dash Culs -- ter -- reux, pé -- teux, mer -- deux,
   Trem -- blez d’hu -- mer ce qu’en -- durent
-  Les humbles et les té -- né -- breux
+  Les hum -- bles et les té -- né -- breux
 
   Chefs su -- prêmes, ducs et preux,
-  Prê -- cheurs en veste de bure,
+  Prê -- cheurs en ves -- te de bure,
   En -- ten -- dez le blues des gueux
-  Des humbles et des té -- né -- breux
+  Des hum -- bles et des té -- né -- breux
 }
 
 

@@ -46,7 +46,8 @@ CubainBrice =
 
 CubainPianoMd =
 \relative do' {
-  \repeat unfold 6 s2*4
+  r8
+  \repeat unfold 60 s2*4
 }
 
 CubainPianoMg =

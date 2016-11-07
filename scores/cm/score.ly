@@ -4,5 +4,5 @@
 lang = "fr"
 input = "fr"
 skel = "cm"
-structure = '("Ouverture" "Java" "Tango" "Song" "Disco" "Chanson" "LiedI" "LiedII" "LiedIII" "Blues" "Zouk" "Biguine" "Cubain")
-structure = '("Biguine")
+structure = '("Ouverture" "Java" "Tango" "Song" "Disco" "Chanson" "PasticheI" "PasticheII" "PasticheIII" "LiedI" "LiedII" "LiedIII" "Blues" "Zouk" "Biguine" "Cubain")
+%structure = '("Biguine")

@@ -26,7 +26,7 @@ ChansonBrice =
   sol'2 do,8 re la'4 re, do
   sol'2 r4
   R2.*3
-  r2 reb8 mib sib'4 mib, re8 la'
+  r2 dod,8 mib sib'4 mib, re8 la'
   re,4 r mib sib' mib, fa do'2 r4
   R2.*3
 }
@@ -47,7 +47,7 @@ ChansonFlo =
   mi8 fa sib fa fad sol do2 r4
   R2.*3
   r2 sol8 do sol4 fa8 sib do4
-  r sol do re4. lab do2 r4
+  r sol do re4. sold, do2 r4
 }
 
 ChansonMarc =
