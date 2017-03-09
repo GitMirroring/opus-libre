@@ -263,6 +263,10 @@ DiscoBriceTexte = \keepWithTag #'Brice \DiscoList
 
 %(Flo, Brice, Marc)
 
+% Oratorio (adagio),
+% chanson française (traditionnelle)
+% milonga (latino)
+
 ChansonList =
 \lyricmode {
   \tag #'Brice {
@@ -307,43 +311,91 @@ ChansonList =
     Je par -- ta -- ge tes sché -- mas,
     Tes sché -- mas é -- lé -- gants
   }
-  %{
-Dites bien ceci	Répétons ces mots	Rabâcher cela
-Restez précis	Comme en écho	Ne m’emballe pas
-
-Je médite tes titres, tes mérites
-	Je contemple tes fort bons côtés	Je regarde tes grands avantages
-
-Je m’entiche de l’esprit d’élite
-	Je gobe ce corps de Roméo	Je m’attache à cette âme exaltée
-
-Dites bien ceci	Répétons ces mots	Rabâcher cela
-Restez précis	Comme en écho	Ne m’emballe pas
-
-Je décide de tisser des liens
-	Je m’efforce de former des rencontres	Je tâche de lancer des amarres
-
-Je dessine le destin de ces vies
-	Je compose le sort de ces personnes	Je présage l’après de ces âges
-  %}
+  %%%%%%% Couplet 2 %%%%%%%%%%
+  \tag #'Brice {
+    Di -- tes bien ce -- ci
+  }
+  \tag #'Flo {
+    Ré -- pé -- tons ces mots
+  }
+  \tag #'Marc {
+    Ra -- bâ -- cher ce -- la
+  }
+  \tag #'Brice {
+    Res -- tez pré -- cis
+  }
+  \tag #'Flo {
+    Comme en é -- cho
+  }
+  \tag #'Marc {
+    Ne m’em -- bal -- le pas
+  }
+  \tag #'Brice {
+    Je mé -- di -- te tes ti -- tres,
+    je mé -- di -- te tes mé -- ri -- tes
+  }
+  \tag #'Flo {
+    Je con -- tem -- ple tes bons cô -- tés,
+    Tes forts bons cô -- tés
+  }
+  \tag #'Marc {
+    Je re -- gar -- de tes a -- van -- tages,
+    Tes grands a -- van -- ta -- ges
+  }
+  \tag #'Brice {
+    Je m’en -- ti -- che de l’es -- prit,
+    de l’es -- prit d’é -- lite
+  }
+  \tag #'Flo {
+    Je go -- be ce corps,
+    ce corps de Ro -- mé -- o
+  }
+  \tag #'Marc {
+    Je m’at -- tache à cette âme,
+    à cette âme e -- xal -- tée
+  }
+  %%%%%%% Couplet 3 %%%%%%%%%%
+  \tag #'Brice {
+    Di -- tes bien ce -- ci
+  }
+  \tag #'Flo {
+    Ré -- pé -- tons ces mots
+  }
+  \tag #'Marc {
+    Ra -- bâ -- cher ce -- la
+  }
+  \tag #'Brice {
+    Res -- tez pré -- cis
+  }
+  \tag #'Flo {
+    Comme en é -- cho
+  }
+  \tag #'Marc {
+    Ne m’em -- bal -- le pas
+  }
+  \tag #'Brice {
+    Je dé -- ci -- de de tis -- ser des liens
+  }
+  \tag #'Flo {
+    Je m’ef -- for -- ce de for -- mer des ren -- contres
+  }
+  \tag #'Marc {
+    Je tâ -- che de lan -- cer des a -- marres
+  }
+  \tag #'Brice {
+    Je des -- si -- ne le de -- stin de ces vies
+  }
+  \tag #'Flo {
+    Je com -- po -- se le sort de ces per -- sonnes
+  }
+  \tag #'Marc {
+    Je pré -- sa -- ge l’a -- près de ces âges
+  }
 }
 
 ChansonMarcTexte = \keepWithTag #'Marc \ChansonList
 ChansonFloTexte = \keepWithTag #'Flo \ChansonList
 ChansonBriceTexte = \keepWithTag #'Brice \ChansonList
-
-%{
-A - O - I
-Traditionnel
-Chanson française
-Chant grégorien
-Milonga
-Adagio
-Oratorio
-Piano
-Latino
-%}
-
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%    Scène VI    %%%%%%%%%%%%%%%%%%%%%%%%%%
 
@@ -531,7 +583,7 @@ LiedIIBriceTexte =
   Vin, di -- ssi -- pe cet -- te tris -- tes -- se_;
   Je me sens dé -- pé -- rir.
   J’en -- vie les rê -- ves de l’i -- vres -- se
-  Et l'im -- per -- ti -- nent rire_!
+  Et l’im -- per -- ti -- nent rire_!
 
   Bel é -- li -- xir de li -- es -- se,
   Ver -- se l’i -- vres -- se_;
@@ -548,7 +600,7 @@ LiedIIIBriceTexte =
   While the ice is piled high
 
   Still, this sire is rich
-  While this girl is e -- ver smil -- ing
+  While his girl -- friend’s e -- ver smil -- ing
   Be si -- lent li -- ttle child
   Ne -- ver weep
 }
@@ -597,7 +649,8 @@ BluesPruneTexte =
 
 %% Zouk (Prune, Flo) ----------------------------------------------%
 
-%   Chorus / Punk rock / Soul / Funkcore
+%   Soul,
+% Chorus / Punk rock / Soul
 
 ZoukList =
 \lyricmode {
@@ -743,6 +796,168 @@ ZoukPruneTexte = \keepWithTag #'Prune \ZoukList
 
 %FIXME: TBC
 
+XXXList =
+\lyricmode {
+  \tag #'Flo {
+    Les hom -- mes rê -- vent de dor -- lo -- ter
+    Mes ten -- dres for -- mes
+  }
+  \tag #'Prune {
+    Les ju -- les rê -- vent de tur -- lu -- ter
+    En -- tre mes ju -- pes
+  }
+  \tag #'Brice {
+    Les fil -- les rê -- vent de mi -- li -- ter
+    En fem -- mes li -- bres
+  }
+  \tag #'Flo {
+    Les hom -- mes se com -- por -- tent en hom -- mes,
+    for -- cé -- ment
+  }
+  \tag #'Prune {
+    Les ju -- les de -- meu -- rent des ju -- les,
+    jus -- te -- ment
+  }
+  \tag #'Brice {
+    Les fil -- les s’ex -- pri -- ment en fil -- les,
+    é -- vi -- dem -- ment
+  }
+  %%%%%%%%%%%% Couplet 1b %%%%%%%%%%%
+  \tag #'Brice {
+    Les fil -- les ex -- ci -- tent le dé -- sir
+    Des es -- prits li -- bres
+  }
+  \tag #'Flo {
+    Les hom -- mes se co -- gnent le front
+    Con -- tre nos for -- mes
+  }
+  \tag #'Prune {
+    Les ju -- les res -- tent per -- pé -- tuelle -- ment
+    En vue des ju -- pes
+  }
+  \tag #'Flo {
+    Les hom -- mes se com -- por -- tent en hom -- mes,
+    for -- cé -- ment
+  }
+  \tag #'Prune {
+    Les ju -- les de -- meu -- rent des ju -- les,
+    jus -- te -- ment
+  }
+  \tag #'Brice {
+    Les fil -- les s’ex -- pri -- ment en fil -- les,
+    é -- vi -- dem -- ment
+  }
+  %%%%%%%%%%%% Couplet 1c %%%%%%%%%%%
+  \tag #'Prune {
+    Les ju -- les ne brû -- lent que de
+    Re -- le -- ver les ju -- pes
+  }
+  \tag #'Brice {
+    Les fil -- les m’é -- lec -- tri -- sent si
+    Je les sens li -- bres
+  }
+  \tag #'Flo {
+    Les hom -- mes dont le fonds est bon
+    Mettent les formes
+  }
+  \tag #'Flo {
+    Les hom -- mes se com -- por -- tent en hom -- mes,
+    for -- cé -- ment
+  }
+  \tag #'Prune {
+    Les ju -- les de -- meu -- rent des ju -- les,
+    jus -- te -- ment
+  }
+  \tag #'Brice {
+    Les fil -- les s’ex -- pri -- ment en fil -- les,
+    é -- vi -- dem -- ment
+  }
+
+  %{ Parlé :
+PRUNE -- Cesse un peu de tendre des perches vers cette jeunette !
+
+BRICE -- Je te prie de te mêler de tes intérêts et de respecter les miens.
+
+FLO -- Oh, c’est bon, on reprend ! Seconde strophe.
+  %}
+
+  %%%%%%%%%%%% Couplet 2a %%%%%%%%%%%
+  \tag #'Brice {
+    Les fil -- les me sem -- blent sen -- si -- bles
+    Fi -- nes et dignes
+  }
+  \tag #'Prune {
+    Les ju -- les sem -- blent fé -- rus de stupre
+    Et de lu -- xu -- re
+  }
+  \tag #'Flo {
+    Les hom -- mes sem -- blent o -- bsé -- dés
+    Et c’est trop drôle
+  }
+  \tag #'Flo {
+    Les hom -- mes se com -- por -- tent en hom -- mes,
+    for -- cé -- ment
+  }
+  \tag #'Prune {
+    Les ju -- les de -- meu -- rent des ju -- les,
+    jus -- te -- ment
+  }
+  \tag #'Brice {
+    Les fil -- les s’ex -- pri -- ment en fil -- les,
+    é -- vi -- dem -- ment
+  }
+  %%%%%%%%%%%% Couplet 2b %%%%%%%%%%%
+  \tag #'Flo {
+    Les hom -- mes s’ho -- no -- rent d’être ob -- scè --nes
+    Com -- me c’est drô -- le
+  }
+  \tag #'Brice {
+    Les fil -- les rient si gen -- ti -- ment
+    Et res -- tent di -- gnes
+  }
+  \tag #'Prune {
+    Les ju -- les, leur pré -- ten -- due fer -- veur
+    N’est que lu -- xu -- re
+  }
+  \tag #'Flo {
+    Les hom -- mes se com -- por -- tent en hom -- mes,
+    for -- cé -- ment
+  }
+  \tag #'Prune {
+    Les ju -- les de -- meu -- rent des ju -- les,
+    jus -- te -- ment
+  }
+  \tag #'Brice {
+    Les fil -- les s’ex -- pri -- ment en fil -- les,
+    é -- vi -- dem -- ment
+  }
+  %%%%%%%%%%%% Couplet 2c %%%%%%%%%%%
+  \tag #'Prune {
+    Les ju -- les cu -- vent les re -- lents
+    De leur luxure
+  }
+  \tag #'Flo {
+    Les hom -- mes sont com -- me des porcs
+    Fol -- le -- ment drô -- les
+  }
+  \tag #'Brice {
+    Les fil -- les m’in -- spirent l’en -- vie sin -- cère
+    D’en ê -- tre di -- gne
+  }
+  \tag #'Flo {
+    Les hom -- mes se com -- por -- tent en hom -- mes,
+    for -- cé -- ment
+  }
+  \tag #'Prune {
+    Les ju -- les de -- meu -- rent des ju -- les,
+    jus -- te -- ment
+  }
+  \tag #'Brice {
+    Les fil -- les s’ex -- pri -- ment en fil -- les,
+    é -- vi -- dem -- ment
+  }
+}
+
 %{
 O - U - I
 Electronic body music (EBM)
@@ -769,21 +984,22 @@ World music +++
 BiguineList =
 \lyricmode {
   \tag #'(Brice Prune) {
-    C'en est bien fi -- ni, c'est sûr
+    C’en est bien fi -- ni, c’est sûr
     Des dis -- pu -- tes ri -- di -- cules
     De ces stu -- pi -- des in -- jures
     Des in -- sul -- tes qui cir -- culent
 
-    L'u -- ni -- té en -- fin re -- luit
-    C'est un tel suc -- cès de dire
+    L’u -- ni -- té en -- fin re -- luit
+    C’est un tel suc -- cès de dire
     Ce sim -- ple ver -- be_: je suis
-    Rien ne peut plus l'in -- ter -- dire
+    Rien ne peut plus l’in -- ter -- dire
   }
+  %% FIXME: nouvelles paroles
   \tag #'Brice {
     Je suis Brice, le seul
   }
   \tag #'Prune {
-    Je suis Prune, l'unique
+    Je suis Prune, l’unique
   }
   \tag #'Brice {
     Je suis une belle gueule
@@ -803,6 +1019,18 @@ BiguineList =
   \tag #'Prune {
     Je fuis celui qui sue
   }
+  \tag #'(Brice Prune) {
+    L’en -- ten -- te qui règne i -- ci
+    Est de cel -- les qui per -- si -- stent
+    Je peux su -- i -- vre tes ré -- cits
+    Tu peux m’in -- di -- quer des pi -- stes
+
+    Plus de que -- rel -- les de -- puis
+    Que l’esprit n’est plus mu -- et
+    Je te dis ce que je su -- is
+    Tu me dis ce que tu es
+  }
+  %% FIXME: paroles
 }
 
 BiguineBriceTexte = \keepWithTag #'Brice \BiguineList
@@ -812,6 +1040,8 @@ BiguinePruneTexte = \keepWithTag #'Prune \BiguineList
 %%%%%%%%%%%%%%%%%%%%%%%%%%    Scène XIII  %%%%%%%%%%%%%%%%%%%%%%%%%%
 
 %% Musique cubaine (Prune, Brice, Marc) ---------------------------%
+
+% Guajira, Changui, Cumbria
 
 CubainMarcTexte =
 \lyricmode {
@@ -874,27 +1104,239 @@ CubainPruneTexte = \CubainBriceTexte
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%    Scène XIV   %%%%%%%%%%%%%%%%%%%%%%%%%%
 
-%(Prune, Brice, Marc, Flo)
+%(Prune, Marc)
 
-%Romantique ? Jazz fusion ?
+% Guaracha (rumba)
+% Tumba francesa (cuba)
+% Murga (chants du carnaval)
 
-%FIXME: TBC
+RhumbaTexte =
+\lyricmode {
+  % FIXME: duo
+
+  Un ta -- bleau de Ré -- mi Blan -- chard
+  Un vase ar -- cha -- ï -- que de Crète
+  Un grand vais -- se -- lier cam -- pa -- gnard
+  Un \dash gri -- gri et deux a -- mu -- lettes
+
+  Un sac Her -- mès en peau de bête
+  U -- ne table en mar -- que -- te -- rie
+  Un ser -- vi -- ce de huit as -- siettes
+  Un très an -- cien plan de Pa -- ris
+
+  Un li -- vre de Mi -- chel Si -- card
+  \dash Vingt -- quatre car -- reaux d’ar -- ba -- lète
+  Un lustre à tê -- te de ca -- nard
+  La Sain -- \dash te -- Cha -- pelle en ma -- quette
+
+  Un in -- cu -- na -- ble de Be -- ckett
+  Une chap -- ka de Si -- bé -- rie
+  Un truc à fair’ la vi -- nai -- grette
+  Et un au -- tre plan de Pa -- ris
+
+  Un brû -- lis de Chris -- tian Jac -- card
+  Un tran -- sect de Paul-Ar -- mand Gette
+  Une pièce en cui -- vre d’un li -- ard
+  Le Taj Ma -- hal en al -- lu -- mettes
+
+  Le cad -- die de Mat -- thieu Lau -- rette
+  U -- ne djel -- la -- ba d’Al -- gé -- rie
+  Un bel étui à ci -- ga -- rettes
+  Et un au -- tre plan de Pa -- ris
+
+  Quatre chan -- de -- liers Hen -- ri VII
+  Un au -- then -- tique Guar -- ne -- ri
+  Deux di -- zai -- nes de sta -- tu -- ettes
+  Et un der -- nier plan de Pa -- ris
+}
 
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%    Scène XV    %%%%%%%%%%%%%%%%%%%%%%%%%%
 
 %(Prune, Marc, Flo)
 
-%Romantique ? Jazz fusion ?
+% Baroque ?
+
+%{
+Afro-Cuban jazz
+Anarcho-punk
+Bajourou
+Bambuco
+Chouval bwa
+Dappan koothu
+Hora lungă
+Junkanoo
+Komagaku
+Krautrock
+Mapouka
+Mushroom Jazz
+Organum
+Pop sunda
+Punta rock
+Quan ho
+Sato kagura
+Son cubano
+Soul jazz
+Togaku
+Wassoulou
+%}
+
+BaroqueTexte =
+\lyricmode {
+  %% FIXME: trio
+
+  Mon père é -- tait un hon -- nête mar -- chand
+  Qui fai -- sait com -- merce d’épices
+  Il pos -- sé -- dait sur la mer du Le -- vant
+  Deux ga -- lè -- res à son ser -- vice
+
+  Un tri -- ste jour, pour af -- faire il fal -- lut
+  Qu’il em -- bar -- quât sur l’u -- ne d’elles
+  Hé -- las_! du sort, la cru -- au -- té vou -- lut
+  Qu’il fût pris par des in -- fi -- dèles
+
+  Ces mé -- créants exi -- gè -- rent bien -- tôt
+  Pour que mon père eût droit de vivre
+  Qu’il leur cé -- dât ou -- tre ses deux ba -- teaux
+  U -- ne ran -- çon de mil -- le livres
+
+  De -- vant choi -- sir ou la ruine ou la mort
+  Il fit une é -- pître à ma mère
+  Quand elle ap -- prit ce tri -- ste coup du sort
+  Ses lar -- mes cou -- lè -- rent a -- mères
+
+  Pour re -- trou -- ver un é -- poux trop ai -- mé
+  A -- vec un su -- blime cou -- rage
+  Elle em -- bar -- qua sur un na -- vire ar -- mé
+  Cin -- glant vers ces cô -- tes sau -- vages
+
+  À ses cô -- tés deux en -- fants in -- no -- cents
+  Pou -- pons en -- core à la ma -- melle
+  I -- gno -- raient tout des des -- seins me -- na -- çants
+  De la mer aux fu -- reurs mor -- telles
+
+  A -- près deux jours de na -- vi -- ga -- tion
+  U -- ne tem -- pête fu -- ri -- bonde
+  Fit cha -- vi -- rer notre em -- bar -- ca -- tion
+  Et nous pré -- ci -- pi -- ta dans l’onde
+}
 
 %FIXME: TBC
 
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%    Scène XVI   %%%%%%%%%%%%%%%%%%%%%%%%%%
 
-%(Prune, Marc)
+%(Prune, Marc, Flo, Brice)
 
-%
+% Romantique, Jazz fusion
 
-%FIXME: TBC
+RomantiqueListe =
+\lyricmode {
+  \tag #'Marc {
+    Que ces vains or -- ne -- ments, que ces voi -- les me pèsent
+    C’est la gran -- de pi -- tié de la lan -- gue fran -- çaise
+  \tag #'(Marc Flo) {
+    Un ami vé -- ri -- table est une dou -- ce chose
+    Et rose elle a vé -- cu ce que vi -- vent les roses
+  }
+  \tag #'Flo {
+    La chair est triste, hé -- las, et j’ai lu tous les livres
+    Et qui vit sans ta -- bac n’est pas digne de vivre
+  }
+  \tag #'(Flo Brice) {
+    Je fais sou -- vent ce rêve é -- trange et pé -- né -- trant
+    Car le jeune homme est beau, mais le vieil -- lard est grand
+  }
+  \tag #'(Flo Brice Marc) {
+    Vous a -- vez bien su -- jet d’ac -- cu -- ser la na -- ture
+    Qui veut voya -- ger loin mé -- nage sa mon -- ture
+  }
+  \tag #'(Brice Marc) {
+    La cri -- tique est ai -- sée, et l’art est dif -- fi -- cile
+    Non, non, c’est bien plus beau lors -- que c’est in -- utile
+  }
+  \tag #'Brice {
+    Hy -- po -- crite lec -- teur, mon sem -- bla -- ble, mon frère
+    Mon âme a son se -- cret, ma vie a son mys -- tère
+  }
+  \tag #'Gwen {
+    Je suis le té -- né -- breux, le veuf, l’in -- con -- so -- lé
+    Un seul ê -- tre vous manque et tout est dé -- peu -- plé
+  }
+  \tag #'Prune {
+    Le cor -- néd -- bîf en boîte em -- peste la re -- mise
+    Ah_! qu’en termes ga -- lants ces \dash choses -- là sont mises
+  }
+  \tag #'(Prune Flo) {
+    Ten -- dre corps fé -- mi -- nin, ton plus bel apa -- nage
+    Qui m’est une pro -- vince, et beau -- coup da -- van -- tage
+  }
+  \tag #'(Prune Flo Brice) {
+    Je re -- çus de l’a -- mour la pre -- miè -- re le -- çon
+    Aux armes, ci -- toyens, for -- mez vos ba -- taillons
+  }
+  \tag #'(Prune Brice) {
+    Pour qui sont ces ser -- pents qui sif -- flent sur vos têtes
+    É -- che -- ve -- lé, li -- vide au mi -- lieu des tem -- pêtes
+  }
+  \tag #'(Prune Brice Marc) {
+    Ta tac -- tique é -- tait toc, ta Ka -- tie t’a quit -- té
+    Il n’y a plus d’a -- près à \dash Saint -- Ger -- main-des-Prés
+  }
+  \tag #'(Prune Marc) {
+    Lais -- se fai -- re le temps, ta vail -- lance et ton roi
+    Vous êtes le Phé -- nix des hô -- tes de ces bois
+  }
+  \tag #'(Prune Marc Flo) {
+    C’est la lut -- te fi -- nal’, grou -- \dash pons -- nous et de -- main
+    Ne gra -- vons pas nos noms au bas d’un par -- che -- min
+  }
+  \tag #'(Prune Marc Flo Brice) {
+    A noir, E blanc, I rouge, U vert, O bleu_: voy -- elles
+    Bé -- nis -- sant vo -- tre nom de lou -- ange im -- mor -- telle
+  }
+%[Les répliques suivantes sont chantées toutes ensemble dans une terrible cacophonie qui va crescendo.]
+  \tag #'Marc {
+    Ah_! le pe -- tit vin blanc qu’on boit sous les ton -- nelles
+    Ou pen -- chés à l’avant des blan -- ches ca -- ra -- velles
+  }
+  \tag #'Flo {
+    Qu’il est jo -- li gar -- çon, l’as -- sas -- sin de Pa -- pa
+    Des goûts et des cou -- leurs on ne dis -- cute pas
+  }
+  \tag #'Brice {
+    Por -- tez ce vieux whis -- ky au ju -- ge blond qui fume
+    Toute dou -- ceur con -- tient u -- ne part d’a -- mer -- tume
+  }
+  \tag #'Prune {
+    Le train ne peut par -- tir que les por -- tes fer -- mées
+    Mais ce n’est plus pa -- reil et tout est a -- bî -- mé
+  }
+  \tag #'Gwen {
+    %[essaye de couvrir le vacarme en criant et en jouant fortissimo]
+    Si -- lence_! Fer -- \dash mez -- la_! Tai -- \dash sez -- vous_! É -- cou -- tez_!
+    Cal -- \dash mez -- vous_! Bou -- \dash clez -- la_! Vos gueu -- les_! Ar -- rê -- tez_!
+  }
+  \tag #'Marc {
+    C’é -- tait l’heu -- re tran -- quille où les li -- ons vont boire
+    Et ve -- nant de null’ part sur -- git un ai -- gle noir
+  }
+  \tag #'Flo {
+    Comme un vol de ger -- fauts hors du char -- nier na -- tal
+    Il m’a fi -- lé un’ bei -- gn’, j’y_ai fi -- lé mon fu -- tal
+  }
+  \tag #'Brice {
+    Si vous me pour -- sui -- vez pré -- ve -- nez vos gen -- darmes
+    Le pres -- by -- tè -- re n’a rien per -- du de son charme
+  }
+  \tag #'Prune {
+    J’ai dis -- lo -- qué ce grand ni -- ais d’a -- le -- xan -- drin
+    Au -- jour -- d’hui plus qu’hi -- er et bien moins que de -- main
+  }
+  \tag #'Gwen {
+    A -- ssez_! Je n’en peux plus_! Tai -- \dash sez -- vous tout de suite_!
+    %[à part]
+    Ils ne m’en -- ten -- dent pas... Tant pis, je prends la fuite_!
+  }
+}
 
