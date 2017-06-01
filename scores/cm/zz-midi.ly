@@ -194,3 +194,20 @@ CubainDrums = \drummode {
   \midi {}
 }
 
+%% Rumba ----------------------------------- %
+
+RumbaDrums = \drummode {
+  \repeat unfold 128 { gui16 guis guis8 guil guil}
+}
+
+\score {
+  <<
+    \new Staff \with {midiInstrument= "trombone" } { <>\pp \RumbaMarc }
+    \new Staff \with {midiInstrument= "clarinet" } { <> \ff \RumbaPrune }
+    \new PianoStaff \with {midiInstrument= "acoustic guitar (nylon)"} <<
+      \RumbaGrille
+    >>
+    \new DrumVoice \RumbaDrums
+  >>
+  \midi {}
+}

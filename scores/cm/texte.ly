@@ -1,7 +1,14 @@
 % Harmoniques -- texte.ly -----------------------------------------%
 % (c) 2013-2016 Nicolas Graner <http://graner.net/nicolas>
 
-%% version 37
+%% version 41
+
+
+% assourdi
+% rigaudon
+% tambourin
+% audio
+
 
 #(ly:set-option 'use-variable-names #t)
 %#(set-global-staff-size 28)
@@ -1106,50 +1113,77 @@ CubainPruneTexte = \CubainBriceTexte
 
 %(Prune, Marc)
 
-% Guaracha (rumba)
+% Guaracha (rumba cubana)
 % Tumba francesa (cuba)
 % Murga (chants du carnaval)
 
-RhumbaTexte =
+RumbaList =
 \lyricmode {
-  % FIXME: duo
-
-  Un ta -- bleau de Ré -- mi Blan -- chard
-  Un vase ar -- cha -- ï -- que de Crète
-  Un grand vais -- se -- lier cam -- pa -- gnard
-  Un \dash gri -- gri et deux a -- mu -- lettes
-
-  Un sac Her -- mès en peau de bête
-  U -- ne table en mar -- que -- te -- rie
-  Un ser -- vi -- ce de huit as -- siettes
-  Un très an -- cien plan de Pa -- ris
-
-  Un li -- vre de Mi -- chel Si -- card
-  \dash Vingt -- quatre car -- reaux d’ar -- ba -- lète
-  Un lustre à tê -- te de ca -- nard
-  La Sain -- \dash te -- Cha -- pelle en ma -- quette
-
-  Un in -- cu -- na -- ble de Be -- ckett
-  Une chap -- ka de Si -- bé -- rie
-  Un truc à fair’ la vi -- nai -- grette
-  Et un au -- tre plan de Pa -- ris
-
-  Un brû -- lis de Chris -- tian Jac -- card
-  Un tran -- sect de Paul-Ar -- mand Gette
-  Une pièce en cui -- vre d’un li -- ard
-  Le Taj Ma -- hal en al -- lu -- mettes
-
-  Le cad -- die de Mat -- thieu Lau -- rette
-  U -- ne djel -- la -- ba d’Al -- gé -- rie
-  Un bel étui à ci -- ga -- rettes
-  Et un au -- tre plan de Pa -- ris
-
-  Quatre chan -- de -- liers Hen -- ri VII
-  Un au -- then -- tique Guar -- ne -- ri
-  Deux di -- zai -- nes de sta -- tu -- ettes
-  Et un der -- nier plan de Pa -- ris
+  \tag #'Marc {
+    Un ta -- bleau de Ré -- mi Blan -- chard
+    Un vase ar -- cha -- ï -- que de Crète
+  }
+  \tag #'(Marc Prune) {
+    Un grand vais -- se -- lier cam -- pa -- gnard
+    Un \dash gri -- gri et deux a -- mu -- lettes
+  }
+  \tag #'Marc {
+    Un sac Her -- mès en peau de bête
+    U -- ne table en mar -- que -- te -- rie
+  }
+  \tag #'(Marc Prune) {
+    Un ser -- vi -- ce de hu -- it as -- si -- ettes
+    Un très an -- cien plan de Pa -- ris
+  }
+  \tag #'Prune {
+    Un li -- vre de Mi -- chel Si -- card
+    \dash Vingt -- qua -- tre car -- reaux d’ar -- ba -- lète
+  }
+  \tag #'(Marc Prune) {
+    Un lustre à tê -- te de ca -- nard
+    La Sain -- \dash te -- Cha -- pelle en ma -- quette
+  }
+  \tag #'Prune {
+    Un in -- cu -- na -- ble de Be -- ckett
+    U -- ne chap -- ka de Si -- bé -- rie
+    Un truc
+  }
+  \tag #'(Marc Prune) {
+    à fair’ la vi -- nai -- gret -- te
+    Et un au -- tre plan de Pa -- ris
+  }
+  \tag #'Marc {
+    Un brû -- lis de Chris -- ti -- an Jac -- card
+    Un tran -- sect de \dash Paul -- Ar -- mand Gette
+  }
+  \tag #'(Marc Prune) {
+    U -- ne pi -- èce en cu -- i -- vre d’un li -- ard
+    Le Taj Ma -- hal en al -- lu -- mettes
+  }
+  \tag #'Prune {
+    Le cad -- die de Mat -- thieu Lau -- rette
+    U -- ne djel -- la -- ba d’Al -- gé -- rie
+  }
+  \tag #'(Marc Prune) {
+    Un bel é -- tu -- i à ci -- ga -- rettes
+    Et un au -- tre plan de Pa -- ris
+  }
+  \tag #'Marc {
+    Qua -- tre chan -- de -- liers Hen -- ri VII
+  }
+  \tag #'(Marc Prune) {
+    Un au -- then -- ti -- que Gu -- ar -- ne -- ri
+  }
+  \tag #'Prune {
+    Deux di -- zai -- nes de sta -- tu -- ettes
+  }
+  \tag #'(Marc Prune) {
+    Et un der -- nier plan de Pa -- ris
+  }
 }
 
+RumbaMarcTexte = \keepWithTag #'Marc \RumbaList
+RumbaPruneTexte = \keepWithTag #'Prune \RumbaList
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%    Scène XV    %%%%%%%%%%%%%%%%%%%%%%%%%%
 
@@ -1235,6 +1269,7 @@ RomantiqueListe =
   \tag #'Marc {
     Que ces vains or -- ne -- ments, que ces voi -- les me pèsent
     C’est la gran -- de pi -- tié de la lan -- gue fran -- çaise
+  }
   \tag #'(Marc Flo) {
     Un ami vé -- ri -- table est une dou -- ce chose
     Et rose elle a vé -- cu ce que vi -- vent les roses
