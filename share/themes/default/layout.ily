@@ -21,6 +21,25 @@
 %% (like ignoreMelismata etc.), see etc/layout/*.ily.
 
 
+%% Thanks to Harm:
+% https://lists.nongnu.org/archive/html/lilypond-user/2012-11/msg00134.html
+
+chordNamesWithRestsLayout =
+\with {
+  noChordSymbol = ##f
+  \consists Rest_engraver
+  \consists Multi_measure_rest_engraver
+  \override Rest.font-size = #-4
+  \override MultiMeasureRest.font-size = #-4
+  % No idea, why r1 needs to be special-cased:
+  \override Rest.after-line-breaking =
+    #(lambda (grob)
+      (let* ((dur-log (ly:grob-property grob 'duration-log))
+             (staff-pos (if (= dur-log 0) 0 2)))
+      (ly:grob-set-property! grob 'staff-position staff-pos)))
+  \override MultiMeasureRest.staff-position = #2
+}
+
 \layout {
   \context {
     \Score
@@ -43,5 +62,9 @@
       \raise #4
       \musicglyph #"scripts.upbow"
     }
+  }
+  \context {
+    \ChordNames
+    \chordNamesWithRestsLayout
   }
 }

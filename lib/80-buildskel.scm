@@ -191,7 +191,7 @@ exists with that name.  If so, parse it."
                             lang:numbers
                             (cons "" lang:numbers))))
           (map (lambda (x)
-                  (let ((staff-name (string-append (*current-part*) name (string-capitalize x))))
+                  (let ((staff-name (string-append name (string-capitalize x))))
                      (append! musiclist (list
                         #{ \newStaff $staff-name #}))))
             lang:numbers)
