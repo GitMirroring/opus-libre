@@ -55,7 +55,7 @@ DiscoGrille =
   do4. re8 s2
   mi4.:m9 la8 s2
   do4.:7 si8:7 s2
-  mi4.:m9 la8 s2
+  mi4.:7 la8:7 s2
   re4.:7 sol8 s2
   do4.:m7 fa4.:7 mib4:7
   la2:m7 re:7
@@ -125,7 +125,8 @@ DiscoBrice =
   r4 sib8. do16 sol'8 do,~ do4
   r re8 mib \t 2 {fa4 fad sol la sib si} do2
   r do8 re sol, fa mi mib fa do'~ do fa, r4
-  r fa8 fad sol la sol la sib do sib do16 reb~ reb2
+  r fa8 fad sol lab solb lab
+  sib do sib do16 reb~ reb2
   R1*6
   reb4. solb,8 r fa mib fa do'8. sib16~ sib8 lab~ lab r reb, mib
   \t {fa4 solb lab} sib4 do8 dod re4. red8 r2

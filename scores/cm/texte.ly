@@ -108,8 +108,9 @@ TangoList =
   }
   \tag #'Marc {
     %très à l’aise, comme dans une conversation mondaine
-    E -- xac -- te -- ment. D’a -- près les thè -- ses de Des -- car -- tes
-    L’â -- me tend à s’é -- le -- ver, la pa -- res -- se l’en é -- carte
+    E -- xac -- te -- ment.
+    D’a -- près les thè -- ses de Des -- car -- tes,
+    L’â -- me tend à s’é -- le -- ver, la pa -- res -- se l’en é -- carte…
   }
   \tag #'Flo {
     No -- tre corps est l’ob -- jet des for -- ces de New -- ton_;
@@ -120,11 +121,11 @@ TangoList =
     Dans le cas, je l’ad -- mets, des let -- tres et des arts
   }
   \tag #'Flo {
-    Le temps sem -- ble fort long lors des mo -- ments trop sombres
-    Les se -- con -- des s’é -- grènent, on en comp -- te le nombre.
-    En op -- po -- sé, le temps s’en -- vole promp -- te -- ment
+    Le temps sem -- ble fort long lors des mo -- ments trop som -- bres_;
+    Les se -- con -- des s’é -- grènent, on en comp -- te le nom -- bre.
+    En op -- po -- sé, le temps s’en -- vo -- le promp -- te -- ment
     Lors des bel -- les ren -- contres et des très bons mo -- ments.
-    Comme en vo -- tre pré -- sence, mon cher… mon cher… Er -- nest
+    Comme en vo -- tre pré -- sence, mon cher… mon cher… Er -- nest_?
   }
 }
 
@@ -1263,6 +1264,18 @@ BaroqueTexte =
 %(Prune, Marc, Flo, Brice)
 
 % Romantique, Jazz fusion
+
+%% Reggae fusion: https://www.youtube.com/watch?v=taaeaWlI7is
+%% https://www.youtube.com/watch?v=hwE5gfZlMZY
+%% https://www.youtube.com/watch?v=k8Ti2oeILh0
+%% https://www.youtube.com/watch?v=9AG6ubkSIn4
+%% https://www.youtube.com/watch?v=uc2UEfWjvo8
+%% https://www.youtube.com/watch?v=NQtPIysh9C0
+%% https://www.youtube.com/watch?v=eEJ2b6IaGWU
+%% https://www.youtube.com/watch?v=StlMdNcvCJo
+%% https://www.youtube.com/watch?v=ne2Tox4v_0Q
+
+
 
 RomantiqueListe =
 \lyricmode {
