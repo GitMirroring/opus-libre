@@ -59,6 +59,20 @@ DiscoGrille =
   re4.:7 sol8 s2
   do4.:m7 fa4.:7 mib4:7
   la2:m7 re:7
+  %% Refrain
+  sol4.:m9 do8 s2
+  sol4.:m9 do8 s2
+  sol4.:maj7 do8:7 s2
+  sol4.:sus4 fa8/do s2
+  sol2:m re:m7 do:m9 fa
+  fa4.:/sol mib8:maj7/sol s2
+  mib4.:maj7/sol re8:m7/sol s2
+  mib4.:maj7/sol re8:m7/sol s2
+  re4.:m7/sol do8:m/sol s2
+  do4.:/sol sol8:m9 s2
+  do4.:/sol sol8:m9 s2
+  sol4.:m9 do8 s2
+  sol4.:m9 do8 s2
 }
 
 DiscoFlo =
@@ -105,6 +119,17 @@ DiscoFlo =
   \t 2 {la sol la si do sib} si4. la8 r2
   \bar "||"
   R1*2
+  re8. do16~ do8 sol~ sol fa sib mi,
+  la8. sol16~ sol8 fa~ fa16 do8.~ do8 r
+  \t {re4 mi fad} sol8 sold16 la sol8 fa
+  mib2. r4
+  la8 fa sib4 r8 si r4
+  do8 sol r dod r re la r
+  mib' sib r8 la4 sol8 r4
+  fa4 r8 mib4 re8 r4
+  r8 do4 sib8 r4 do r2 dod
+  re1~ re2. r4
+  \bar "|."
 }
 
 DiscoBrice =
@@ -121,7 +146,7 @@ DiscoBrice =
   si4. mi,8~ mi4 re8 la' re, reb do sol'~ sol4 do,8 re
   mib4 fa8 sol \t {lab4 sib do} re4. re8 r2
   R1*2
-  r4 si, sib8. fa'16~ fa8 sib,
+  r4 do, sib8. fa'16~ fa8 sib,
   r4 sib8. do16 sol'8 do,~ do4
   r re8 mib \t 2 {fa4 fad sol la sib si} do2
   r do8 re sol, fa mi mib fa do'~ do fa, r4
@@ -134,6 +159,15 @@ DiscoBrice =
   r8 do si mi, si'4. mi,8 si'8. mi,16~ mi8 si'~ si4 r8 mi,
   \t 2 {mib4 fa fad sol la sib} do4. re8 r2
   R1*2
+  r4 do fa,8 do' sib la
+  sol do, dod re la'4 re,8 r
+  r2 mib8 fa16 sol la8 sib
+  \t {do4 sib do} re2
+  do8 sib r la mib' lab, re4
+  r8 sol, fa4 do' fa,8 mib
+  sib'4 r mib, re r mib r fa8. mi16
+  r4 fad sol r la2 sib la1~ la2. r4
+  \bar "|."
 }
 
 DiscoPianoMd =
@@ -202,10 +236,6 @@ DiscoPianoMd =
   <re fa sol do>8. <sib mib sol>16~ q8 <la do re fa>~ q2
   r8 <sib re fa la>4. r8 <mi fa la do>~ q16 re fa la
   <mib sol sib re>8 q q q16 <fa la do> r2
-  <re mib sol sib>4. <do mib fa la>8~ q2
-  <do re fa la>4. <sib do mi sol>8~ q4 <sib re mib>
-  <la do fa>4 q <sib re mib sol> <sib reb fa solb>
-  <reb fa lab do>8 q q q16 <reb mib sol sib> r2
 }
 
 DiscoPianoMg =
@@ -273,8 +303,4 @@ DiscoPianoMg =
   sol8 la sib si16 do r4 fa,8 fad
   sol4 fa8 mi16 re~ re4. re8
   do re mib mi16 fa r8 re la sib
-  mib mib' mib, fa~ fa4 fa
-  sib,8 sib' sib, do~ do2
-  re8 re mib fa16 sol r8 solb lab la
-  sib sib, do reb16 mib r4 r16 mib reb do
 }

@@ -247,19 +247,20 @@ DiscoList =
   }
   \tag #'Flo {
     Oh, com -- ment ren -- con -- trer l’homme ho -- no -- ré
-    D’ê -- tre le père de mes bé -- bés_!
+    D’ê -- tre le pè -- re de mes bé -- bés_!
   }
   \tag #'Brice {
-    Il est si dif -- fi -- cile d’ê -- tre digne
-    D’ê -- tre le père de ses bé -- bés_!
+    Il est si dif -- fi -- ci -- le d’ê -- tre di -- gne
+    D’ê -- tre le pè -- re de ses bé -- bés_!
   }
   \tag #'Flo {
-    L’hom -- me bon, fort, noble, cool, drôle, sobre,
-    Ten -- dre, zen, le -- ste, ferme et fervent
+    L’hom -- me bon, fort, no -- ble, cool, drô -- le, so -- bre,
+    Ten -- dre, zen, le -- ste, fer -- me et fer -- vent
   }
   \tag #'Brice {
-    E -- xi -- \dash ste -- t_-_il, ce phé -- nix pres -- sen -- ti,
-    Ten -- dre, zen, le -- ste, ferme et fervent
+    Eh, __ _ e -- xi -- \dash ste -- t_-_il,
+    ce phé -- nix pres -- sen -- ti,
+    Ten -- dre, zen, le -- ste, fer -- me et fer -- vent
   }
 }
 
