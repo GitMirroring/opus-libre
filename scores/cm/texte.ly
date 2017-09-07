@@ -348,7 +348,7 @@ ChansonList =
     Tes forts bons cô -- tés
   }
   \tag #'Marc {
-    Je re -- gar -- de tes a -- van -- tages,
+    Je re -- gar -- de tes a -- van -- ta -- ges,
     Tes grands a -- van -- ta -- ges
   }
   \tag #'Brice {
@@ -374,7 +374,7 @@ ChansonList =
     Ra -- bâ -- cher ce -- la
   }
   \tag #'Brice {
-    Res -- tez pré -- cis
+    …_et res -- tez pré -- cis
   }
   \tag #'Flo {
     Comme en é -- cho
@@ -386,19 +386,31 @@ ChansonList =
     Je dé -- ci -- de de tis -- ser des liens
   }
   \tag #'Flo {
-    Je m’ef -- for -- ce de for -- mer des ren -- contres
+    Je m’ef -- for -- ce de for -- mer des ren -- con -- tres
   }
   \tag #'Marc {
-    Je tâ -- che de lan -- cer des a -- marres
+    Je tâ -- che de lan -- cer des a -- mar -- res
   }
   \tag #'Brice {
     Je des -- si -- ne le de -- stin de ces vies
   }
   \tag #'Flo {
-    Je com -- po -- se le sort de ces per -- sonnes
+    Je com -- po -- se le sort de ces per -- son -- nes
   }
   \tag #'Marc {
-    Je pré -- sa -- ge l’a -- près de ces âges
+    Je pré -- sa -- ge l’a -- près de ces â -- ges
+  }
+  \tag #'Brice {
+    Je des -- si -- ne le de -- stin,
+    le des -- tin de ces vies.
+  }
+  \tag #'Flo {
+    Je com -- po -- se le sort,
+    le sort de ces per -- sonnes.
+  }
+  \tag #'Marc {
+    Je pré -- sa -- ge l’a -- près,
+    l’a -- près de ces âges.
   }
 }
 
