@@ -1,7 +1,7 @@
 ;------------------------------------------------------------------;
 ; opus_libre -- text.scm                                           ;
 ;                                                                  ;
-; (c) 2008-2011 Valentin Villenave <valentin@villenave.net>        ;
+; (c) 2008-2019 Valentin Villenave <valentin@villenave.net>        ;
 ;                                                                  ;
 ;     opus_libre is a free framework for GNU LilyPond: you may     ;
 ; redistribute it and/or modify it under the terms of the GNU      ;
@@ -157,7 +157,7 @@
                       (if (number? staff-pos)
                           (set! current-staff-position staff-pos)))))
       #{ \once \set fingeringOrientations = #'(left)
-         \once \override Fingering #'X-extent = #'(-2.0 . 0.0)
+         \once \override Fingering.X-extent = #'(-2.0 . 0.0)
          $(add-bracket current-staff-position #t text music)
          $music #})))
 
@@ -175,7 +175,7 @@
                       (if (number? staff-pos)
                           (set! current-staff-position staff-pos)))))
       #{ \once \set fingeringOrientations = #'(left)
-         \once \override Fingering #'X-extent = #'(-2.0 . 0.0)
+         \once \override Fingering.X-extent = #'(-2.0 . 0.0)
          $(add-bracket current-staff-position #f text music)
          $music #})))
 

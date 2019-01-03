@@ -1,7 +1,7 @@
 %------------------------------------------------------------------%
 % opus_libre -- notationrules.ily                                  %
 %                                                                  %
-% (c) 2008-2011 Valentin Villenave <valentin@villenave.net>        %
+% (c) 2008-2019 Valentin Villenave <valentin@villenave.net>        %
 %                                                                  %
 %     opus_libre is a free framework for GNU LilyPond: you may     %
 % redistribute it and/or modify it under the terms of the GNU      %
@@ -21,8 +21,8 @@
 \layout {
   \context {
     \Score
-    \override PaperColumn #'keep-inside-line = ##t
-    \override NonMusicalPaperColumn #'keep-inside-line = ##t
+    \override PaperColumn.keep-inside-line = ##t
+    \override NonMusicalPaperColumn.keep-inside-line = ##t
     autoAccidentals = #modern-accidentals-style % see liblayout.scm
     autoCautionaries = #modern-cautionaries-style
     extraNatural = ##f

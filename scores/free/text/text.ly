@@ -5,15 +5,15 @@
 voiceOneWordsOne = \lyricmode {
  Join us now and
  share the so -- ftware;
- You'll be __
+ You’ll be __
  free, ha -- ckers,
- you'll be
+ you’ll be
  free. __
  Join us now and
  share the so -- ftware;
- You'll be __
+ You’ll be __
  free, ha -- ckers,
- you'll be
+ you’ll be
  free.
 }
 
@@ -26,9 +26,9 @@ voiceOneWordsTwo = \lyricmode {
  true. __
  But they can -- not
  help their neigh -- bors;
- That's not __
+ That’s not __
  good, ha -- ckers,
- that's not
+ that’s not
  good.
 }
 
@@ -38,7 +38,7 @@ voiceOneWordsThree = \lyricmode {
  call, ha -- ckers,
  at our
  call, __
- We'll throw out those
+ We’ll throw out those
  \set ignoreMelismata = ##t % for "li -- cen -- ses"
  dir -- ty li -- cen -- ses.
  \unset ignoreMelismata
