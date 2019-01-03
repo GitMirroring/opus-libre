@@ -1,7 +1,7 @@
 %------------------------------------------------------------------%
 % opus_libre -- paper.ily                                          %
 %                                                                  %
-% (c) 2008-2011 Valentin Villenave <valentin@villenave.net>        %
+% (c) 2008-2019 Valentin Villenave <valentin@villenave.net>        %
 %                                                                  %
 %     opus_libre is a free framework for GNU LilyPond: you may     %
 % redistribute it and/or modify it under the terms of the GNU      %
@@ -38,7 +38,7 @@
     \override #'(baseline-skip . 3.5)
     \fill-page {
       \rounded-box \column {
-        \vspace #1
+        \combine \null \vspace #1
         \fill-line { \fromproperty #'header:dedication }
         \override #'(baseline-skip . 3.5)
         \column {
@@ -66,7 +66,7 @@
           \fill-line {
             \fromproperty #'header:date
           }
-          \vspace #1
+          \combine \null \vspace #1
         }
       }
     }
@@ -74,7 +74,7 @@
 
   scoreTitleMarkup = \markup {
     \column {
-      \vspace #2
+      \combine \null \vspace #2
       \on-the-fly #print-all-headers { \bookTitleMarkup \hspace #1 }
       \fill-line {
         \huge \bold % default was regular size and weight
@@ -84,7 +84,7 @@
       \fill-line {
         \fromproperty #'header:piece-subtitle
       }
-      \vspace #1
+      \combine \null \vspace #1
       \fill-line {
         \fromproperty #'header:instrument
         \fromproperty #'header:author

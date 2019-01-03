@@ -1,7 +1,7 @@
 ;------------------------------------------------------------------;
 ; opus_libre -- scripts.scm                                        ;
 ;                                                                  ;
-; (c) 2008-2011 Valentin Villenave <valentin@villenave.net>        ;
+; (c) 2008-2019 Valentin Villenave <valentin@villenave.net>        ;
 ;                                                                  ;
 ;     opus_libre is a free framework for GNU LilyPond: you may     ;
 ; redistribute it and/or modify it under the terms of the GNU      ;
@@ -75,12 +75,12 @@
 (define accentedNote
  (define-music-function (x) (ly:music?)
    #{ \once \set fingeringOrientations = #'(left)
-      \once \override Fingering #'X-extent = #'(0 . 1)
-      \once \override Fingering #'font-size = #1 %% default is -5
+      \once \override Fingering.X-extent = #'(0 . 1)
+      \once \override Fingering.font-size = #1 %% default is -5
       $(add-script "scripts.sforzato" x) $x #}))
 
 (define slashStem #{
- \once \override Stem #'stencil =
+ \once \override Stem.stencil =
  #(lambda (grob)
     (let* ((x-parent (ly:grob-parent grob X))
             (is-rest? (ly:grob? (ly:grob-object x-parent 'rest))))

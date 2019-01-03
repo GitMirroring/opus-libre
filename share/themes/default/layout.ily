@@ -1,7 +1,7 @@
 %------------------------------------------------------------------%
 % opus_libre -- layout.ily                                         %
 %                                                                  %
-% (c) 2008-2011 Valentin Villenave <valentin@villenave.net>        %
+% (c) 2008-2019 Valentin Villenave <valentin@villenave.net>        %
 %                                                                  %
 %     opus_libre is a free framework for GNU LilyPond: you may     %
 % redistribute it and/or modify it under the terms of the GNU      %
@@ -44,23 +44,23 @@ chordNamesWithRestsLayout =
   \context {
     \Score
     %% subdivideBeams = ##t % set by default (see notationrules.ily)
-    \override TrillPitchAccidental #'avoid-slur = #'inside
-    \override TimeSignature #'style = #'()
-    \override SystemStartBracket #'collapse-height = #1
-    \override SystemStartBrace #'collapse-height = #1
+    \override TrillPitchAccidental.avoid-slur = #'inside
+    \override TimeSignature.style = #'()
+    \override SystemStartBracket.collapse-height = #1
+    \override SystemStartBrace.collapse-height = #1
 
   %% TextScript indications are printed using the \indic markup command
   %% (see bin/markup-commands.scm)
-    \override TextScript #'stencil =
+    \override TextScript.stencil =
       #(lambda (grob)
          (let ((grob-markup (ly:grob-property grob 'text)))
            (grob-interpret-markup grob (make-indic-markup grob-markup))))
-    \override TextScript #'direction = #UP
+    \override TextScript.direction = #UP
 
-    \override BreathingSign #'text = \markup {
+    \override BreathingSign.text = \markup {
       \hspace #0
       \raise #4
-      \musicglyph #"scripts.upbow"
+      \musicglyph "scripts.upbow"
     }
   }
   \context {
