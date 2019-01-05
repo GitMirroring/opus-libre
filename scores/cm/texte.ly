@@ -3,6 +3,11 @@
 
 %% version 41
 
+\header {
+  title = "Harmoniques"
+  subtitle = \markup \with-url "http://harmoniques.xyz" "harmoniques.xyz"
+  composer = "Nicolas Graner & Valentin Villenave"
+}
 
 % assourdi
 % rigaudon
@@ -816,8 +821,46 @@ ZoukPruneTexte = \keepWithTag #'Prune \ZoukList
 %(Prune, Flo, Brice)
 
 %FIXME: TBC
+%{
+O - U - I
+Eurodisco
+fusion
+gothique ++
+électronique ++
+post-industriel
+Nu-disco (disco house)
+World music +++
+Bedouin, iroquois, sioux, hindou, Puerto Rico
+potpourri
+bouzouki
+Volksmusik
+Impromptu
+Unison
+virtuoso
+Introduction
+Epilogue, Ritenuto, Diminuendo, impetuoso
+Giusto, Furioso, Risoluto, Ruvido, Subito, Luminoso
+Sourdine
 
-XXXList =
+Electronic body music (EBM)
+Hip-house
+symphonique
+mélodique
+Microhouse
+Quiet storm (ballades soul)
+communiste
+religious
+musicologie
+biomusic
+
+Sunshine pop
+musique concrète
+jeu vidéo
+quodlibet
+https://imslp.org/wiki/Category:Folk_Songs,_Swiss
+%}
+
+PotpourriList =
 \lyricmode {
   \tag #'Flo {
     Les hom -- mes rê -- vent de dor -- lo -- ter
@@ -979,24 +1022,9 @@ FLO -- Oh, c’est bon, on reprend ! Seconde strophe.
   }
 }
 
-%{
-O - U - I
-Electronic body music (EBM)
-Eurodisco
-Hip-house
-fusion
-gothique ++
-symphonique
-mélodique
-Microhouse
-électronique ++
-post-industriel
-Nu-disco (disco house)
-Quiet storm (ballades soul)
-communiste
-World music +++
-%}
-
+PotpourriFloTexte = \keepWithTag #'Flo \PotpourriList
+PotpourriBriceTexte = \keepWithTag #'Brice \PotpourriList
+PotpourriPruneTexte = \keepWithTag #'Prune \PotpourriList
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%    Scène XII   %%%%%%%%%%%%%%%%%%%%%%%%%%
 
@@ -1207,8 +1235,17 @@ RumbaPruneTexte = \keepWithTag #'Prune \RumbaList
 
 %{
 Afro-Cuban jazz
-Anarcho-punk
+manouche
 Bajourou
+Bambuco (flûte, colombie)
+Hora lungă (flûte, roumanie)
+Organum (contrapuctum)
+rubato
+troubadour (galoubet, tambour)
+new orleans blues
+fade out !
+
+Anarcho-punk
 Bambuco
 Chouval bwa
 Dappan koothu
@@ -1227,56 +1264,115 @@ Son cubano
 Soul jazz
 Togaku
 Wassoulou
+
+
 %}
 
 BaroqueTexte =
 \lyricmode {
-  %% FIXME: trio
-
   Mon père é -- tait un hon -- nête mar -- chand
   Qui fai -- sait com -- merce d’épices
   Il pos -- sé -- dait sur la mer du Le -- vant
   Deux ga -- lè -- res à son ser -- vice
+  \tag #'Marc {
+    Le goût des ba -- teaux
+  }
+  \tag #'Prune {
+    Le bout des gâ -- teaux
+  }
 
   Un tri -- ste jour, pour af -- faire il fal -- lut
   Qu’il em -- bar -- quât sur l’u -- ne d’elles
   Hé -- las_! du sort, la cru -- au -- té vou -- lut
   Qu’il fût pris par des in -- fi -- dèles
+  \tag #'Marc {
+    Pi -- ra -- tes ot -- to -- mans
+  }
+  \tag #'Prune {
+    To -- ma -- tes au pi -- ment
+  }
 
   Ces mé -- créants exi -- gè -- rent bien -- tôt
   Pour que mon père eût droit de vivre
   Qu’il leur cé -- dât ou -- tre ses deux ba -- teaux
   U -- ne ran -- çon de mil -- le livres
+  \tag #'Marc {
+    Ça en fait de l’or
+  }
+  \tag #'Prune {
+    Le lait, ça sent fort
+  }
 
   De -- vant choi -- sir ou la ruine ou la mort
   Il fit une é -- pître à ma mère
   Quand elle ap -- prit ce tri -- ste coup du sort
   Ses lar -- mes cou -- lè -- rent a -- mères
+  \tag #'Marc {
+    Triste et ac -- ca -- blée
+  }
+  \tag #'Prune {
+    Christ est at -- ta -- blé
+  }
 
   Pour re -- trou -- ver un é -- poux trop ai -- mé
   A -- vec un su -- blime cou -- rage
   Elle em -- bar -- qua sur un na -- vire ar -- mé
   Cin -- glant vers ces cô -- tes sau -- vages
+  \tag #'Marc {
+    Mit à l’eau des voiles
+  }
+  \tag #'Prune {
+    Vit des os à moelle
+  }
 
   À ses cô -- tés deux en -- fants in -- no -- cents
   Pou -- pons en -- core à la ma -- melle
   I -- gno -- raient tout des des -- seins me -- na -- çants
   De la mer aux fu -- reurs mor -- telles
+  \tag #'Marc {
+    La mort de mou -- tards
+  }
+  \tag #'Prune {
+    Mou -- tarde A -- mo -- ra
+  }
 
   A -- près deux jours de na -- vi -- ga -- tion
   U -- ne tem -- pête fu -- ri -- bonde
   Fit cha -- vi -- rer notre em -- bar -- ca -- tion
   Et nous pré -- ci -- pi -- ta dans l’onde
+  \tag #'Marc {
+    Au choc, à la mer
+  }
+  \tag #'Prune {
+    Cho -- co -- lat a -- mer
+  }
+
+  La Pro -- vi -- dence en -- voy -- a sur les flots
+  L’au -- teur de no -- tre sau -- ve -- tage
+  U -- ne cha -- loupe et qua -- tre ma -- te -- lots
+  Qui nous me -- nè -- rent au ri -- vage
+  \tag #'Marc {
+    L’a -- bri des mi -- oches
+  }
+  \tag #'Prune {
+    L’a -- mi des bri -- oches
+  }
+
+  Ma mère ain -- si sur -- vé -- cut a -- vec moi
+  Quant à mon frère et sa nour -- rice
+  Nous les crû -- mes per -- dus, Dieu_! quel é -- moi
+  Au fond de l’a -- mer pré -- ci -- pice
 }
 
-%FIXME: TBC
-
+BaroqueTexteFlo = \removeWithTag #'(Marc Prune) \BaroqueTexte
+BaroqueTexteMarc = \keepWithTag #'Marc \BaroqueTexte
+BaroqueTextePrune = \keepWithTag #'Prune \BaroqueTexte
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%    Scène XVI   %%%%%%%%%%%%%%%%%%%%%%%%%%
 
 %(Prune, Marc, Flo, Brice)
 
-% Romantique, Jazz fusion
+% Romantique, Jazz fusion, ars subtilior, Suomisaundi
 
 %% Reggae fusion: https://www.youtube.com/watch?v=taaeaWlI7is
 %% https://www.youtube.com/watch?v=hwE5gfZlMZY

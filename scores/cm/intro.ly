@@ -25,7 +25,7 @@ IntroMarc = \relative do' {
   la, fa'2 r4
   la, fa'2 r4
   la, fa' r2
-  la, fa'2 r4
+  la,4 fa'2 r4
   la, fa' r2
 }
 

@@ -6,19 +6,19 @@
 
 TangoGrille =
 \chordmode {
-  R1*8
+  s1*8
   sib1*2 mib:m/sib lab1:m/sib fa sib1*2:7
   la1:m la2:m sol re:m sib la1:m re:maj7 re:m7
   mi2:7 fa:7 sol mi:7
   sib1*2:7 mib1:m/sib sib:7
   si:7/si mi:7/sib re2:7/sib sol:7/sib mib:m/sib
-  sib4 r r2 R1
+  sib4 r r2 s1
   sib1*2:7 mib1:m/sib mib:dim/sib lab:m6/sib
   mib:/sib fa4:7/sib sib2.:7
   mi2:7 sib:7 mi:7 si:7 mi:7
   re1:m9 la:m9 re:m9 la:m9
   fa:/sol do:maj7/sol re:m7/sol do:maj7/sol
-  reb:7/sol re2.:7/sol mi:7/sol R2.
+  reb:7/sol re2.:7/sol mi:7/sol s2.
 }
 
 TangoFlo =
