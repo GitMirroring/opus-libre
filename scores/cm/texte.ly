@@ -21,7 +21,13 @@
 \layout {
   \context {
     \Staff
+    \RemoveAllEmptyStaves
     %  \override StaffSymbol.thickness = #3
+  }
+  \context {
+    \PianoStaff
+    fontSize = #-2
+    \override StaffSymbol.staff-space = #(magstep -2)
   }
 }
 

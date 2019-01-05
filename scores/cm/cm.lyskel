@@ -1,9 +1,11 @@
 <<
-  \newChordNames $"Grille"
-  \newStaff $"Flo"
-  \newStaff $"Prune"
-  \newStaff $"Marc"
-  \newStaff $"Brice"
+  \new ChoirStaff <<
+    \newChordNames $"Grille"
+    \newStaff $"Flo"
+    \newStaff $"Prune"
+    \newStaff $"Marc"
+    \newStaff $"Brice"
+  >>
   \newPianoStaff $"Piano"
 >>
 
